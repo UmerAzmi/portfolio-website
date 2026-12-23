@@ -4,19 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Umer Azmi - Portfolio</title>
+  <link rel="icon" href="./images/favicon/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
+  <link rel="manifest" href="./images/favicon/site.webmanifest">
 
   <meta name="description" content="Umer Azmi - Information Technology graduate, Frontend Developer, Python Developer & Data Analyst from Mumbai. Skilled in Python, JavaScript, React, SQL, and Data Analytics.">
   <meta name="author" content="Umer Azmi">
   <meta name="keywords" content="Umer Azmi, web developer, Python developer, React developer, full stack developer, Mumbai, portfolio">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://umerazmi.github.io/portfolio-website/">
   <meta property="og:title" content="Umer Azmi - Portfolio">
   <meta property="og:description" content="Software Developer based in Mumbai.">
-  <meta property="og:url" content="https://umerazmi.github.io">
+  <meta property="og:url" content="https://umerazmi.github.io/portfolio-website/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://umerazmi.github.io/images/desktop-preview.png">
+  <meta property="og:image" content="https://umerazmi.github.io/portfolio-website/images/desktop-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Umer Azmi - Portfolio">
+  <meta name="twitter:description" content="Software Developer based in Mumbai.">
+  <meta name="twitter:image" content="https://umerazmi.github.io/portfolio-website/images/desktop-preview.png">
 
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -470,6 +477,7 @@
         const btn  = this.querySelector('button[type="submit"]');
         const note = document.getElementById('formNote');
 
+        btn.disabled = true;
         btn.textContent = 'Sending...';
         btn.style.opacity = '0.7';
 
@@ -487,14 +495,17 @@
             this.reset();
           } else {
             note.textContent = '❌ Something went wrong. Please email me directly.';
+            note.style.color = '#e05555';
             note.classList.add('visible');
           }
         } catch {
           note.textContent = '❌ Network error. Please email me directly.';
+          note.style.color = '#e05555';
           note.classList.add('visible');
         }
 
-        btn.textContent = 'Send Message ✈';
+        btn.disabled = false;
+        btn.innerHTML = 'Send Message <i class="fa-solid fa-paper-plane"></i>';
         btn.style.opacity = '1';
       });
 
