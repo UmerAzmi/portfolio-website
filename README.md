@@ -2,7 +2,7 @@
 
 Modern, fully responsive portfolio built with HTML, CSS, and JavaScript. Content dynamically rendered from JSON with a dark theme and smooth animations.
 
-🔗 **Live:** [View Live Portfolio](https://umerazmi.github.io/)
+🔗 **Live:** [View Live Portfolio](https://umerazmi.github.io/portfolio-website-old/)
 
 ---
 
