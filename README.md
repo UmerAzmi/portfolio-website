@@ -1,4 +1,4 @@
-# Umer Azmi — Developer Portfolio
+# Umer Azmi - Developer Portfolio
 
 Modern, fully responsive portfolio built with HTML, CSS, and JavaScript. Content dynamically rendered from JSON with a dark theme and smooth animations.
 
@@ -23,7 +23,7 @@ Modern, fully responsive portfolio built with HTML, CSS, and JavaScript. Content
 * Skills, projects, education and experience all rendered from `data.json`
 * Project filter (All / Live / In Dev / Concept / Completed) with video hover
 * Working contact form via Formspree
-* SEO ready — meta tags, sitemap.xml, robots.txt
+* SEO ready - meta tags, sitemap.xml, robots.txt
 
 ---
 
